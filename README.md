@@ -10,15 +10,15 @@ las cargas y la batería de un CubeSat.
 | bloque1 | Imprime un mensaje: primer programa en C |
 | bloque2 | Asigna valores a variables |
 | bloque3 | Uso de hexadecimal |
-| bloque4 | Uso de sizeof y modifcar variables |
+| bloque4 | Uso de sizeof y modificar variables |
 | bloque5 | Compara el voltaje con un umbral y avisa si la batería está baja |
-| bloque6 | Uso de ciclos for y whille |
+| bloque6 | Uso de ciclos for y while |
 | bloque7 | Uso de funciones |
-| bloque8 | Uso de funciones para #define |
+| bloque8 | Uso de funciones y uso de #define |
 | bloque9 | Lee y enciende bits de un registro con máscaras |
-| bloque10| Prende, apaga y usa toglle para bit |
-| bloque11| Guarda direcciones y usa volatile para hardware |
-| bloque12| Usa punteros |
+| bloque10| Prende, apaga y usa toggle para bit |
+| bloque11| Uso de punteros |
+| bloque12| Guarda direcciones y usa volatile para hardware |
 | bloque13| Uso de lo aprendido para escribir codigo basado en datasheet y reference manual |
 
 ## Cómo compilar
