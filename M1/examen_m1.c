@@ -12,7 +12,6 @@ uint8_t controlar_cargas (uint8_t cargas, uint16_t mv)
     {
         cargas &= ~BIT_CAMARA;
         cargas &= ~BIT_GPS;
-        return cargas;
     }
     return cargas;
 }
