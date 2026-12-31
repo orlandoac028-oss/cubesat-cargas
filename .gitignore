@@ -1,2 +1,11 @@
 *.exe
 *.s
+*.js
+*.py
+*.html
+*.css
+*.jpg
+*.woff2
+*.png
+*.txt
+*.ico
